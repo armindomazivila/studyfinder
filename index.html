@@ -5,9 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="StudyFinder helps students discover free online courses, tutorials, books, and educational resources from around the world.">
+        content="StudyFinder helps students discover free online courses, tutorials, books, programming resources, and educational opportunities from around the world.">
     <meta name="author" content="Armindo Armando Mazivila">
     <meta name="theme-color" content="#16324F">
+    <meta property="og:title" content="StudyFinder | Discover Free Learning Resources">
+    <meta property="og:description"
+        content="Discover free educational resources, online courses, tutorials, and opportunities to learn and grow.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/social-share.jpg">
     <title>StudyFinder | Discover Free Learning Resources</title>
     <link rel="icon" href="images/logo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="styles/normalize.css">
@@ -17,10 +22,11 @@
 </head>
 
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
     <header>
         <div class="header-container">
             <a href="index.html" class="logo" aria-label="StudyFinder home">
-                <img src="images/logo.svg" alt="" class="logo-image">
+                <img src="images/logo.svg" alt="" class="logo-image" width="45" height="45">
                 <span>StudyFinder</span>
             </a>
             <button id="menu-button" type="button" aria-label="Open navigation menu" aria-expanded="false"
@@ -28,61 +34,94 @@
                 ☰
             </button>
             <nav id="navigation" aria-label="Main navigation">
-                <a href="index.html" class="active" aria-current="page">Home</a>
-                <a href="resources.html">Resources</a>
-                <a href="join.html">Join Us</a>
+                <a href="index.html" class="active" aria-current="page">
+                    Home
+                </a>
+                <a href="resources.html">
+                    Resources
+                </a>
+                <a href="join.html">
+                    Join Us
+                </a>
             </nav>
         </div>
     </header>
-    <main>
-        <section class="hero">
+    <main id="main-content">
+        <!-- HERO SECTION -->
+        <section class="hero" aria-labelledby="hero-heading">
             <div class="hero-content">
-                <h1>Discover. Learn. Grow.</h1>
+                <h1 id="hero-heading">
+                    Discover. Learn. Grow.
+                </h1>
                 <p>
                     Find free educational resources from around the world.
-                    Explore courses, tutorials, books, and learning opportunities.
+                    Explore courses, tutorials, books, and learning opportunities
+                    to develop your knowledge and skills.
                 </p>
                 <form id="home-search" role="search">
-                    <label for="search-input">Search educational resources</label>
-                    <input type="search" id="search-input" name="search" placeholder="What do you want to learn?">
-                    <button type="submit">Search</button>
+                    <label for="search-input">
+                        Search educational resources
+                    </label>
+                    <input type="search" id="search-input" name="search" placeholder="What do you want to learn?"
+                        autocomplete="off">
+                    <button type="submit">
+                        Search
+                    </button>
                 </form>
             </div>
             <div class="hero-image">
                 <img src="images/hero-illustration.webp" alt="Student exploring educational resources on a laptop"
-                    width="600" height="450">
+                    width="600" height="450" fetchpriority="high" decoding="async">
             </div>
-
         </section>
-        <section class="categories">
-            <h2>Explore Learning Categories</h2>
+        <!-- LEARNING CATEGORIES -->
+        <section class="categories" aria-labelledby="categories-heading">
+            <h2 id="categories-heading">
+                Explore Learning Categories
+            </h2>
+            <p>
+                Discover opportunities to develop new skills in different fields.
+            </p>
             <div class="category-grid">
                 <a href="resources.html?category=programming" class="category-card">
                     <img src="images/icons/programming.svg" alt="" width="64" height="64" loading="lazy">
                     <h3>Programming</h3>
-                    <p>Learn coding and software development.</p>
+                    <p>
+                        Learn coding, web development, and software development.
+                    </p>
                 </a>
                 <a href="resources.html?category=business" class="category-card">
                     <img src="images/icons/business.svg" alt="" width="64" height="64" loading="lazy">
                     <h3>Business</h3>
-                    <p>Develop business and entrepreneurship skills.</p>
+                    <p>
+                        Develop business, entrepreneurship, and marketing skills.
+                    </p>
                 </a>
                 <a href="resources.html?category=languages" class="category-card">
                     <img src="images/icons/languages.svg" alt="" width="64" height="64" loading="lazy">
                     <h3>Languages</h3>
-                    <p>Improve your communication skills.</p>
+                    <p>
+                        Improve your communication and language skills.
+                    </p>
                 </a>
                 <a href="resources.html?category=science" class="category-card">
                     <img src="images/icons/science.svg" alt="" width="64" height="64" loading="lazy">
                     <h3>Science</h3>
-                    <p>Explore science and technology.</p>
+                    <p>
+                        Explore science, mathematics, and technology.
+                    </p>
                 </a>
             </div>
         </section>
-
-        <section class="featured-resources">
-            <h2>Featured Learning Resources</h2>
-            <p>Explore some opportunities to start learning today.</p>
+        <!-- FEATURED RESOURCES -->
+        <section class="featured-resources" aria-labelledby="featured-heading">
+            <h2 id="featured-heading">
+                Featured Learning Resources
+            </h2>
+            <p>
+                Explore valuable learning opportunities and start developing
+                your skills today.
+            </p>
             <div id="featured-list" class="resource-grid" aria-live="polite" aria-busy="true">
                 <p>Loading featured resources...</p>
             </div>
@@ -90,37 +129,43 @@
                 Explore All Resources
             </a>
         </section>
-        <section class="join-banner">
-            <h2>Share Knowledge With Others</h2>
+        <!-- JOIN STUDYFINDER -->
+        <section class="join-banner" aria-labelledby="join-heading">
+            <h2 id="join-heading">
+                Share Knowledge With Others
+            </h2>
             <p>
                 Join StudyFinder and help students discover valuable
-                educational opportunities.
+                educational opportunities from around the world.
             </p>
-            <a href="join.html" class="button">Join StudyFinder</a>
+            <a href="join.html" class="button">
+                Join StudyFinder
+            </a>
         </section>
     </main>
+    <!-- FOOTER -->
     <footer>
         <div class="footer-container">
-            <div>
+            <div class="footer-brand">
                 <h2>StudyFinder</h2>
-                <p>Making education accessible to everyone.</p>
-            </div>
-            <div>
                 <p>
-                    Contact:
+                    Making education accessible to everyone.
+                </p>
+            </div>
+            <div class="footer-contact">
+                <h2>Contact</h2>
+                <p>
                     <a href="mailto:amazivila@byupathway.edu">
                         amazivila@byupathway.edu
                     </a>
                 </p>
                 <p>Worldwide Learning Community</p>
             </div>
-            <div>
+            <div class="footer-copyright">
                 <p>
-                    &copy;
-                    <span id="current-year"></span>
-                    StudyFinder
+                    &copy; <span id="current-year"></span>
+                    StudyFinder. All rights reserved.
                 </p>
-
             </div>
         </div>
     </footer>
