@@ -74,7 +74,7 @@
         "title": "GitHub Skills",
         "provider": "GitHub",
         "category": "programming",
-        "images": "images/resources/github.webp",
+        "image": "images/resources/github.webp",
         "level": "intermediate",
         "description": "Develop practical skills in GitHub, repositories, and collaborative development.",
         "url": "https://skills.github.com/"

@@ -25,23 +25,21 @@ const resourceImages = {
     design: "images/resources/design.webp"
 };
 
-
 function createResourceImage(resource) {
-
     const image = document.createElement("img");
 
-    image.src = resourceImages[resource.category] || "images/logo.svg";
-
-    image.alt = `${resource.category} learning resources`;
-
+    image.src = resource.image || "images/logo.svg";
+    image.alt = `${resource.title} learning resource`;
     image.loading = "lazy";
-
     image.width = 400;
     image.height = 220;
 
+    image.onerror = () => {
+        image.src = "images/logo.svg";
+    };
+
     return image;
 }
-
 export async function getResources() {
     try {
         const response = await fetch("data/resources.json");
