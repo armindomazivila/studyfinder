@@ -1,5 +1,23 @@
 @media screen and (min-width: 768px) {
 
+    /* Resource Controls */
+    .resource-controls {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem 1.5rem;
+        align-items: end;
+    }
+
+    .resource-controls h2,
+    .resource-controls>p {
+        grid-column: 1 / -1;
+    }
+
+    .filter-group {
+        margin-bottom: 0;
+    }
+
+    /* Header */
     .header-container {
         display: flex;
         flex-wrap: nowrap;
@@ -20,6 +38,7 @@
         height: 58px;
     }
 
+    /* Navigation */
     #menu-button {
         display: none;
     }
@@ -54,6 +73,7 @@
         border-bottom: 3px solid var(--accent-color);
     }
 
+    /* Main Content */
     main {
         max-width: 1250px;
         padding: 1.5rem;
@@ -67,6 +87,7 @@
         font-size: 1.6rem;
     }
 
+    /* Hero Section */
     .hero {
         display: flex;
         flex-direction: row;
@@ -105,17 +126,15 @@
         object-fit: contain;
     }
 
-    #home-search {
-        margin-left: 0;
-        margin-right: 0;
-    }
-
+    /* Home Search */
     #home-search {
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
         align-items: center;
         gap: 0.6rem;
         max-width: 650px;
+        margin-left: 0;
+        margin-right: 0;
         padding: 0.7rem;
     }
 
@@ -140,6 +159,7 @@
         min-height: 50px;
     }
 
+    /* Categories */
     .categories {
         padding: 0.5rem 0;
     }
@@ -153,14 +173,14 @@
     .category-card {
         min-height: 190px;
         padding: 1.5rem 1rem;
-        transition: transform 0.2s ease,
-            box-shadow 0.2s ease;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .category-card h3 {
         font-size: 1.15rem;
     }
 
+    /* Resource Cards */
     .resource-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 1.2rem;
@@ -195,6 +215,7 @@
         text-align: center;
     }
 
+    /* Join Banner */
     .join-banner {
         padding: 3.5rem 2rem;
         border-radius: 16px;
@@ -204,6 +225,7 @@
         font-size: 2rem;
     }
 
+    /* Saved Resources */
     .saved-section {
         padding: 1.8rem;
     }
@@ -213,6 +235,7 @@
         gap: 1rem;
     }
 
+    /* Footer */
     footer {
         padding: 2rem 1.5rem;
     }
@@ -223,4 +246,5 @@
         text-align: center;
         gap: 1.5rem;
     }
+
 }

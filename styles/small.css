@@ -360,6 +360,83 @@ main {
     border-color: var(--secondary-color);
 }
 
+/* Resource search and filters */
+
+.resource-controls {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #f4f6f8;
+    border-radius: 12px;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
+}
+
+.filter-group label {
+    font-weight: 600;
+    color: #16324f;
+}
+
+.filter-group input,
+.filter-group select {
+    width: 100%;
+    padding: 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font: inherit;
+    background-color: #ffffff;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+    outline: 3px solid #e5a000;
+    outline-offset: 2px;
+}
+
+/* Saved resources */
+
+.saved-section {
+    padding: 2rem;
+    margin: 2rem auto;
+    max-width: 1100px;
+    background-color: #f4f6f8;
+    border-radius: 12px;
+}
+
+/* Dialog */
+
+#resource-dialog {
+    width: min(90%, 600px);
+    max-height: 85vh;
+    padding: 2rem;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+#resource-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.65);
+}
+
+#close-dialog {
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    background-color: #16324f;
+    color: white;
+    cursor: pointer;
+}
+
+#close-dialog:hover {
+    background-color: #245b78;
+}
+
 .featured-resources {
     padding: 1rem 0.2rem;
 }
