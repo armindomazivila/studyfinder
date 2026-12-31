@@ -1,5 +1,3 @@
-import { displayResources } from "./displayResources.js";
-
 const resourceList = document.querySelector("#resource-list");
 const resourceCount = document.querySelector("#resource-count");
 const noResults = document.querySelector("#no-results");
